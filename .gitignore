@@ -1,0 +1,50 @@
+# 本地说明 / Agent 配置
+AGENTS.md
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 虚拟环境
+.venv/
+venv/
+env/
+ENV/
+
+# IDE / 编辑器配置
+.idea/
+.vscode/
+*.code-workspace
+
+# 环境变量和本地配置
+.env
+.env.*
+*.local
+
+# MediaPipe 本地下载模型
+gesture_module/models/
+*.task.tmp
+
+# 日志和运行时输出
+*.log
+logs/
+run/
+runs/
+tmp/
+temp/
+
+# 测试 / 覆盖率 / 构建缓存
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
